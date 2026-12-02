@@ -35,7 +35,7 @@ function colorTurno() {
         luzverde1.style.display = "block";
         luzroja2.style.display = "block";
         luzverde2.style.display = "none";
-    } else {
+    } else if (turnoplayer1 == false) {
         luzverde1.style.display = "none";
         luzroja1.style.display = "block";
         luzroja2.style.display = "none";
@@ -48,10 +48,12 @@ function colorTurno() {
 botonJugar.addEventListener("click", iniciarjuego);
 
 function iniciarjuego() {
+    turnoplayer1 = true;
     colorTurno();
     posicionActual = 0;
     posicionBala = 0;
-    turnoplayer1 = true;
+    luzverde2.style.display= "none";
+    luzroja2.style.display = "block";
     luzroja1.style.display = "none";
     luzverde1.style.display = "block";
 
@@ -70,7 +72,7 @@ function cargartambor() {
     //let posicionActual = Math.floor(Math.random() * 6) + 1;
     //return posicionActual;
 
-    posicionBala = Math.floor(Math.random() * 6) + 1;
+    posicionBala = Math.floor(Math.random() * 5) + 1;
 }
 
 function hayBala() {
@@ -115,7 +117,6 @@ function dispararme() {
     } else {
         emptyscreen.style.display = "block";
         posicionActual++;
-        turnoplayer1 = !turnoplayer1;
         colorTurno();
     }
 }
@@ -140,9 +141,9 @@ function win(numero) {
 }
 
 //agregar aparecer boton de jugar de nuevo, te lleve a la funcion iniciar juego -> q esta funcion desaparezca la "winscreen". HECHO✔
-//agregar turnos. HEHCO✔; que funcione:
-//agregar puntaje. HECHO ✔; que funcione:
-//TODO: implementar boton disparar
-//TODO: implementar feedback al presionar un boton
-//TODO: implementar los turnos
+//agregar turnos. HEHCO✔; que funcione:. HECHO ✔;
+//agregar puntaje. HECHO ✔; que funcione:. HECHO ✔;
+//TODO: implementar boton disparar. HECHO ✔;
+//TODO: implementar feedback al presionar un boton. HECHO ✔;
+//TODO: implementar los turnos. HECHO ✔;
 

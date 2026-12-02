@@ -1,3 +1,33 @@
 #container {
-    padding: 3rem;
+    padding: 3rem 3rem 8px 3rem;
+}
+
+#turnos {
+    position: fixed;
+    right: 42%;
+    bottom:30px;
+}
+
+#titulo {
+    position: fixed;
+    right: 38%;
+    bottom:76%;
+}
+
+#botones {
+    position: fixed;
+    right: 45%;
+    bottom:47%;
+}
+
+#emptyscreen {
+    position: fixed;
+    right: 48%;
+    bottom:40%;
+}
+
+#winscreen {
+    position: fixed;
+    right: 45%;
+    bottom:40%;
 }
